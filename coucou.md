@@ -33,6 +33,31 @@ L’objet composite : AVIAS Daphné, ODERZO Flavio, TRAN Thomas
 
 Tout d’abord, nous nous sommes mis d’accord sur le fait de faire nos premières recherches sur Wikipédia et d’autres sites fiables. Ensuite, nous avons essayé de comprendre et d'illustrer le modèle de composite avec un pseudo-code très simplifié afin que tout le monde puisse en discuter, car nous ne l'avions encore jamais rencontré. 
 
+![OC Exemple](https://imgur.com/jj3lrOT)
+
+Puis nous avons réalisé un schéma pour imager le modèle de conception MVC de mémoire et nous l’avons ensuite corrigé avec l’aide de plusieurs schémas sur internet. Enfin nous l’avons fait valider par notre tuteur.
+
+![MVC exemple](https://imgur.com/v3aLq3G)
+
+## Formuler les objectifs d’apprentissage
+
+Les objectifs identifiés pour résoudre le problème sont : 
+* Revoir le cours sur le modèle MVC et trouver de nouvelles informations que aurions laissées passées
+* Continuer les recherches sur l’objet composite qui nous est encore peu familier
+
+## Formuler un plan d’action
+
+Le groupe a convenu de réaliser ses tâches avant la prochaine séance pour leur modèle attribué : 
+* Collecter des informations 
+* Trouver un contexte
+* Réfléchir à une problématique
+* Trouver des solutions
+
+Pour finir nous avons listé tous les livrables que nous devons préparer : 
+* Présentation écrite sous forme de wiki sur github(un wiki incluant les 2 modèles)
+* Exemple précis d'implantation en pseudo-code et/ou Java
+* Lister les sources
+* Support de présentation (documentaire ou technique)
 
 
 
