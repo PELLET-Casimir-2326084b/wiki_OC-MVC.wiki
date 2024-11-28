@@ -63,4 +63,23 @@ Pour finir nous avons listé tous les livrables que nous devons préparer :
 * Support de présentation (documentaire ou technique)
 
 
+# SÉANCE DE RESTRUCTURATION 
+* Date : vendredi 22 novembre
+* Durée : 1h 
+* Participants : ALVARES Titouan, AVIAS Daphné, KERBADOU Islem, ODERZO Islem, PELLET Casimir, TRAN Thomas
+
+
+## Restructuration
+Chaque sous groupe a expliqué aux tableaux ce qu’il avait étudié et préparé. 
+Recap : 
+
+1. Objet composite 
+C’est un modèle de conception appartenant à la catégorie structurelle
+Forces : 
+* Il simplifie la gestion des structures complexes
+* Il permet d’ajouter ou de retirer des composants dynamiquement
+* Il facilite la réutilisation et l’extension du code
+* Faiblesses : 
+* Il peut devenir coûteux si la structure est très profonde
+* Il complexifie la gestion des comportements spécifiques si les objets diffèrent beaucoup
 
