@@ -12,7 +12,7 @@ Après avoir discuté des préférences de chacun, le groupe a réparti les rôl
 * Secrétaire : AVIAS Daphné
 
 
-## Prendre connaissance des documents :
+## Prendre connaissance des documents 
 
 
 Nous commençons par lister les documents qui nous sont mis à disposition : 
@@ -23,7 +23,7 @@ Nous commençons par lister les documents qui nous sont mis à disposition :
 
 [CM4 : PHP “avancé”](https://mickael-martin-nevot.com/univ-amu/iut/but-informatique/developpement-web/s24-cm4-php-avance.pdf) : Cours de PHP incluant des informations et des exemples d’implémentation du modèle MVC
 
-## Comprendre et reformuler le problème : 
+## Comprendre et reformuler le problème 
 
 Les deux modèles de conception sur lesquels nous travaillons sont : le modèle MVC et l’objet composite. Nous avons ainsi décidé de scinder équitablement  le groupe en deux afin que trois personnes travaillent sur chacun des modèles. Par conséquent nous avons : 
 * Le modèle MVC : ALVARES Titouan, KERBADOU Islem, PELLET Casimir
