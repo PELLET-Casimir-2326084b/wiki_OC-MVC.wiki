@@ -76,10 +76,10 @@ Recap :
 1. Objet composite 
 C’est un modèle de conception appartenant à la catégorie structurelle
 Forces : 
-* Il simplifie la gestion des structures complexes
-* Il permet d’ajouter ou de retirer des composants dynamiquement
-* Il facilite la réutilisation et l’extension du code
+* * Il simplifie la gestion des structures complexes
+* * Il permet d’ajouter ou de retirer des composants dynamiquement
+* * Il facilite la réutilisation et l’extension du code
 * Faiblesses : 
-* Il peut devenir coûteux si la structure est très profonde
-* Il complexifie la gestion des comportements spécifiques si les objets diffèrent beaucoup
+* * Il peut devenir coûteux si la structure est très profonde
+* * Il complexifie la gestion des comportements spécifiques si les objets diffèrent beaucoup
 
