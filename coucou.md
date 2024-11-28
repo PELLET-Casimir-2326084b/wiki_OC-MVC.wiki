@@ -1,15 +1,15 @@
 # SÉANCE ALLER 
-> Date : jeudi 14 novembre
-> Durée : 1h 
-> Participants : ALVARES Titouan, AVIAS Daphné, KERBADOU Islem, ODERZO Islem, PELLET Casimir, TRAN Thomas
+* Date : jeudi 14 novembre
+* Durée : 1h 
+* Participants : ALVARES Titouan, AVIAS Daphné, KERBADOU Islem, ODERZO Islem, PELLET Casimir, TRAN Thomas
 
 ## Organisation du groupe
 
 Après avoir discuté des préférences de chacun, le groupe a réparti les rôles comme suit : 
-> Animateur : PELLET Casimir
-> Scribe : ODERZO Flavio
-> Gestionnaire : TRAN Thomas
-> Secrétaire : AVIAS Daphné
+* Animateur : PELLET Casimir
+* Scribe : ODERZO Flavio
+* Gestionnaire : TRAN Thomas
+* Secrétaire : AVIAS Daphné
 
 
 ## Prendre connaissance des documents :
