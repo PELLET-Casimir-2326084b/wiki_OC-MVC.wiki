@@ -16,6 +16,7 @@ Après avoir discuté des préférences de chacun, le groupe a réparti les rôl
 
 
 Nous commençons par lister les documents qui nous sont mis à disposition : 
+
 [TD5 : Exposé sur les modèles de conception](https://mickael-martin-nevot.com/univ-amu/iut/but-informatique/qualite-de-developpement/s45-td5-expose-sur-les-modeles-de-conception.pdf) : Sujet détaillé du devoir, précisions sur les rôles à attribuer dans le groupe, ainsi qu’un calendrier précis des séances d’études et de recherches pour effectuer l’exposé.
 
 [CM4-2 :Présentation de l’apprentissage par problèmes](https://mickael-martin-nevot.com/univ-amu/iut/but-informatique/qualite-de-developpement/s45-cm4-2-presentation-de-l-apprentissage-par-probleme.pdf) : Cours sur les APP avec une courte description du travail demandé
@@ -25,8 +26,8 @@ Nous commençons par lister les documents qui nous sont mis à disposition :
 ## Comprendre et reformuler le problème : 
 
 Les deux modèles de conception sur lesquels nous travaillons sont : le modèle MVC et l’objet composite. Nous avons ainsi décidé de scinder équitablement  le groupe en deux afin que trois personnes travaillent sur chacun des modèles. Par conséquent nous avons : 
-Le modèle MVC : ALVARES Titouan, KERBADOU Islem, PELLET Casimir
-L’objet composite : AVIAS Daphné, ODERZO Flavio, TRAN Thomas
+* Le modèle MVC : ALVARES Titouan, KERBADOU Islem, PELLET Casimir
+* L’objet composite : AVIAS Daphné, ODERZO Flavio, TRAN Thomas
 
 
 ?????
