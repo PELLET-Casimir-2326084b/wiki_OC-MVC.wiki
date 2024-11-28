@@ -75,11 +75,40 @@ Recap :
 
 1. Objet composite 
 C’est un modèle de conception appartenant à la catégorie structurelle
-Forces : 
-* * Il simplifie la gestion des structures complexes
-* * Il permet d’ajouter ou de retirer des composants dynamiquement
-* * Il facilite la réutilisation et l’extension du code
+* Forces : 
+  * Il simplifie la gestion des structures complexes
+  * Il permet d’ajouter ou de retirer des composants dynamiquement
+  * Il facilite la réutilisation et l’extension du code
 * Faiblesses : 
-* * Il peut devenir coûteux si la structure est très profonde
-* * Il complexifie la gestion des comportements spécifiques si les objets diffèrent beaucoup
+  * Il peut devenir coûteux si la structure est très profonde
+  * Il complexifie la gestion des comportements spécifiques si les objets diffèrent beaucoup
+
+![OC Exemple2](https://imgur.com/KYfznwY.png)
+
+Modèle MVC
+* Le modèle MVC voit le jour en 1970 grâce à Trygve Reenskaug
+* C’est un modèle plus complexe que les autres, car c’est une interface dynamique
+* Il est peu modulaire
+* La maintenance est aussi difficile
+* L’organisation des tests peut comporter des difficultés
+* Le modèle est peu évolutif
+
+![MVC exemple2](https://imgur.com/r2VvQ8v.png)
+
+Ensuite, nous avons dessiné à quoi notre Wiki pourrait ressembler. Nous nous somme basé sur des exemples d’autre Wiki sur GitHub : 
+
+![Exemple  structure wiki](https://imgur.com/5USULpr.png)
+
+Formulation d’un plan d’action
+
+Le groupe a établit cette liste de tâches à faire : 
+* Faire le wiki
+  * Faire la page Home
+  * Faire la page MVC
+  * Faire la page Objet composite
+* Continuer les recherches
+* Mettre tout au propre
+* Vérifier les pages de chacun
+* Faire des retours
+* Rendre le projet
 
