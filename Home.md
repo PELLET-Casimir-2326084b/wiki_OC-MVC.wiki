@@ -17,7 +17,9 @@ Après avoir discuté des préférences de chacun, le groupe a réparti les rôl
 
 Nous commençons par lister les documents qui nous sont mis à disposition : 
 [TD5 : Exposé sur les modèles de conception](https://mickael-martin-nevot.com/univ-amu/iut/but-informatique/qualite-de-developpement/s45-td5-expose-sur-les-modeles-de-conception.pdf) : Sujet détaillé du devoir, précisions sur les rôles à attribuer dans le groupe, ainsi qu’un calendrier précis des séances d’études et de recherches pour effectuer l’exposé.
+
 [CM4-2 :Présentation de l’apprentissage par problèmes](https://mickael-martin-nevot.com/univ-amu/iut/but-informatique/qualite-de-developpement/s45-cm4-2-presentation-de-l-apprentissage-par-probleme.pdf) : Cours sur les APP avec une courte description du travail demandé
+
 [CM4 : PHP “avancé”](https://mickael-martin-nevot.com/univ-amu/iut/but-informatique/developpement-web/s24-cm4-php-avance.pdf) : Cours de PHP incluant des informations et des exemples d’implémentation du modèle MVC
 
 ## Comprendre et reformuler le problème : 
