@@ -101,11 +101,12 @@ Ensuite, nous avons dessiné à quoi notre Wiki pourrait ressembler. Nous nous s
 
 Formulation d’un plan d’action
 
-Le groupe a établit cette liste de tâches à faire : 
+Le groupe a établi cette liste de tâches à faire : 
+* Finir la rédaction du suivi : Daphné
 * Faire le wiki
-  * Faire la page Home
-  * Faire la page MVC
-  * Faire la page Objet composite
+  * Faire la page Home : Casimir
+  * Faire la page MVC : Islem (Titouan relecture et correction)
+  * Faire la page Objet composite : Thomas (Flavio relecture et correction)
 * Continuer les recherches
 * Mettre tout au propre
 * Vérifier les pages de chacun
