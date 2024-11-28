@@ -74,6 +74,7 @@ Chaque sous groupe a expliqué aux tableaux ce qu’il avait étudié et prépar
 Recap : 
 
 1. Objet composite 
+
 C’est un modèle de conception appartenant à la catégorie structurelle
 * Forces : 
   * Il simplifie la gestion des structures complexes
@@ -85,7 +86,7 @@ C’est un modèle de conception appartenant à la catégorie structurelle
 
 ![OC Exemple2](https://imgur.com/KYfznwY.png)
 
-Modèle MVC
+2. Modèle MVC
 * Le modèle MVC voit le jour en 1970 grâce à Trygve Reenskaug
 * C’est un modèle plus complexe que les autres, car c’est une interface dynamique
 * Il est peu modulaire
@@ -99,7 +100,7 @@ Ensuite, nous avons dessiné à quoi notre Wiki pourrait ressembler. Nous nous s
 
 ![Exemple  structure wiki](https://imgur.com/5USULpr.png)
 
-Formulation d’un plan d’action
+## Formulation d’un plan d’action
 
 Le groupe a établi cette liste de tâches à faire : 
 * Finir la rédaction du suivi : Daphné
