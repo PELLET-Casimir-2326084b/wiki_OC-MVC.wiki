@@ -33,11 +33,11 @@ L’objet composite : AVIAS Daphné, ODERZO Flavio, TRAN Thomas
 
 Tout d’abord, nous nous sommes mis d’accord sur le fait de faire nos premières recherches sur Wikipédia et d’autres sites fiables. Ensuite, nous avons essayé de comprendre et d'illustrer le modèle de composite avec un pseudo-code très simplifié afin que tout le monde puisse en discuter, car nous ne l'avions encore jamais rencontré. 
 
-![OC Exemple](https://imgur.com/jj3lrOT)
+![OC Exemple](https://imgur.com/jj3lrOT.png)
 
 Puis nous avons réalisé un schéma pour imager le modèle de conception MVC de mémoire et nous l’avons ensuite corrigé avec l’aide de plusieurs schémas sur internet. Enfin nous l’avons fait valider par notre tuteur.
 
-![MVC exemple](https://imgur.com/v3aLq3G)
+![MVC exemple](https://imgur.com/v3aLq3G.png)
 
 ## Formuler les objectifs d’apprentissage
 
