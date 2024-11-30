@@ -1,4 +1,4 @@
-# Objet composite : Wiki GitHub
+# Objet composite
 
 ---
 
