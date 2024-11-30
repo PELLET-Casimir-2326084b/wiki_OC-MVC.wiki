@@ -25,6 +25,8 @@ L'objet composite est un **design pattern structurel** qui permet de manipuler u
 
 ## 2 - Pseudo-code
 
+![image](https://github.com/user-attachments/assets/ca0c77fd-ae53-453a-a7f0-e6a2f9073e09)
+
 ```java
 // Interface commune
 interface Composant {
@@ -97,11 +99,19 @@ L’utilisation du patron composite est une bonne approche à ce problème, car 
 
 ### **Comparaison avec d'autres approches :**
 
-| Critère                 | Modèle Composite          | Structures imbriquées simples |
-|-------------------------|---------------------------|--------------------------------|
-| Gestion hiérarchique    | Uniforme                 | Complexe                      |
-| Ajout/retrait d’éléments| Dynamique                | Limitée                       |
-| Réutilisation           | Élevée                   | Faible                        |
+| Critère                 | Modèle Composite          | Structures imbriquées simples | Listes ou Tableaux             | Approches orientées procédure |
+|-------------------------|---------------------------|--------------------------------|--------------------------------|--------------------------------|
+| **Gestion hiérarchique** | Uniforme                 | Complexe                      | Faible, non intuitive          | Difficile et non réutilisable |
+| **Ajout/retrait d’éléments** | Dynamique                | Limitée                       | Nécessite beaucoup de logique  | Peu flexible                  |
+| **Réutilisation**       | Élevée                   | Faible                        | Moyen                         | Très faible                   |
+| **Lisibilité du code**   | Bonne avec des interfaces | Complexe avec imbriquements   | Lisible pour des structures simples | Faible en cas de logique complexe |
+| **Maintenance**         | Facile                   | Difficile                     | Moyen                         | Difficile                     |
+| **Performances**        | Bonne pour hiérarchies raisonnables | Bonne pour structures simples | Bonne, mais limité en scalabilité | Dépend de la logique appliquée |
+
+### **Analyse supplémentaire :**
+- **Structures imbriquées simples** : adaptées aux structures peu profondes mais deviennent rapidement complexes avec des hiérarchies complexes.
+- **Listes ou Tableaux** : efficaces pour stocker des éléments mais offrent peu de flexibilité pour représenter des relations hiérarchiques ou pour manipuler des groupes d’éléments uniformément.
+- **Approches orientées procédure** : difficiles à maintenir et à faire évoluer dans des projets où la modularité est importante.
 
 ### **Meilleures pratiques :**
 1. **Utiliser des interfaces claires** pour unifier les comportements.
