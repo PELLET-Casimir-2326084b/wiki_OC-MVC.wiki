@@ -93,9 +93,7 @@ Chaque fichier ou dossier est un composant dans la structure. Les fichiers sont 
 
 ## 6 - Solutions
 
-### **Illustration en pseudo-code :**
-
-Mettre en œuvre des interfaces communes pour tous les composants, définir des comportements par défaut pour les composites, et organiser la hiérarchie dans des conteneurs.
+L’utilisation du patron composite est une bonne approche à ce problème, car elle permet de regrouper tous les objets sous un même schéma d’implémentation, avec un comportement par défaut défini par le composant, ainsi que de conserver une hiérarchisation des éléments.
 
 ### **Comparaison avec d'autres approches :**
 
