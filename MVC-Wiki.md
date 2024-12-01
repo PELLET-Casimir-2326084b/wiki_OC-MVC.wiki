@@ -8,25 +8,26 @@ Le modèle **MVC (Model-View-Controller)** est un **design pattern architectural
 
 
 ### **Forces :**
-- Séparation des préoccupations : chaque composante a un rôle clair et distinct.
-- Extensibilité : facilité d’ajouter ou de modifier des fonctionnalités.
-- Réutilisabilité : composants indépendants réutilisables dans différents contextes.
-- Collaboration simplifiée : développeurs back-end et front-end peuvent travailler séparément.
+- **Séparation des préoccupations** : chaque composante a un rôle clair et distinct.
+- **Extensibilité** : facilité d’ajouter ou de modifier des fonctionnalités.
+- **Réutilisabilité** : composants indépendants réutilisables dans différents contextes.
+- **Collaboration simplifiée** : développeurs back-end et front-end peuvent travailler séparément.
 
 ### **Faiblesses :**
-- Complexité initiale : nécessite une bonne compréhension du modèle.
-- Risque de liens trop étroits entre les composants si mal implémenté.
-- Surcharge cognitive pour des projets très simples, à utiliser dans des moyens ou grands projets.
+- **Complexité initiale** : nécessite une bonne compréhension du modèle.
+- **Risque** : liens trop étroits entre les composants si mal implémenté.
+- **Adaptation**: Surcharge cognitive pour des projets très simples, à utiliser dans des moyens ou grands projets.
 
 ### **Principe :**
-- Modèle : gère les données, la logique métier et l’accès à la base de données.
-- Vue : affiche les données (interface utilisateur) et reste indépendante de la logique métier.
-- Contrôleur : agit comme un intermédiaire entre le modèle et la vue, gère les entrées utilisateur et met à jour les autres composants.
+- **Modèle** : gère les données, la logique métier et l’accès à la base de données.
+- **Vue** : affiche les données (interface utilisateur) et reste indépendante de la logique métier.
+- **Contrôleur** : agit comme un intermédiaire entre le modèle et la vue, gère les entrées utilisateur et met à jour les autres composants.
 
 ---
 
 ## 2 - Pseudo-code
 
+```java
 // Modèle : Gestion des données
 class Modele {
     private String donnees;
@@ -47,7 +48,6 @@ class Vue {
     }
 }
 
-```java
 // Contrôleur : Interaction utilisateur
 class Controleur {
     private Modele modele;
