@@ -147,3 +147,4 @@ Le modèle MVC offre une approche modulaire et robuste pour séparer les respons
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
 - [OpenClassroom](https://openclassrooms.com/fr/courses/4670706-adoptez-une-architecture-mvc-en-php/7847928-decouvrez-comment-fonctionne-une-architecture-mvc)
+- Et notre expérience durant les différents projets ...
