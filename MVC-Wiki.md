@@ -25,7 +25,7 @@ Le modèle **MVC (Model-View-Controller)** est un **design pattern architectural
 
 ---
 
-## 2 - Pseudo-code
+## 2 - Pseudo-code et Schema
 
 ![image](https://user.oc-static.com/upload/2022/05/09/16521047600873_P2C1-3%20%281%29.png)
 
