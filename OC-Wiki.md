@@ -125,5 +125,5 @@ L’utilisation du patron composite est une bonne approche à ce problème, car 
 - **Recommandation :** adopter le modèle composite lorsque les éléments partagent un comportement cohérent et une logique hiérarchique.
 
 ### **Sources :**
-[Wikipedia - Composite (patron de conception)](https://fr.wikipedia.org/wiki/Composite_(patron_de_conception))
+[Wikipedia - Composite (patron de conception)](https://fr.wikipedia.org/wiki/Composite_(patron_de_conception))  
 [Refactoring Guru - Composite](https://refactoring.guru/design-patterns/composite)
