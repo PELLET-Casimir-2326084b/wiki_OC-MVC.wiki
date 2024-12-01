@@ -130,10 +130,14 @@ Le modèle MVC offre une approche modulaire et robuste pour séparer les respons
 - Garder le modèle indépendant des autres composants.
 - Minimiser les responsabilités du contrôleur (évitons les "contrôleurs obèses").
 - Ne pas inclure de logique métier dans la vue.
-- Utiliser des frameworks adaptés pour une implémentation efficace (ex. Spring, Angular).
 
 ---
 
 ## Infos supplémentaires :
 - **Limitations** : MVC peut devenir complexe pour des projets très simples ou des équipes inexpérimentées.
 - **Recommandation** : idéal pour des projets évolutifs et collaboratifs, où la modularité et la maintenance sont essentielles.
+
+## **Sources**
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+- [OpenClassroom](https://openclassrooms.com/fr/courses/4670706-adoptez-une-architecture-mvc-en-php/7847928-decouvrez-comment-fonctionne-une-architecture-mvc)
