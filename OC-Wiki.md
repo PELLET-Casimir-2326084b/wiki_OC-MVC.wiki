@@ -4,7 +4,7 @@
 
 ## 1 - Comprendre l'objet composite
 
-L'objet composite est un **design pattern structurel** qui permet de manipuler un ensemble d’objets comme s’il s’agissait d’un seul objet. Ce modèle est particulièrement utile pour représenter des **structures hiérarchiques**, telles que des arbres ou des graphes. Grâce à lui, les opérations comme l’ajout, la suppression ou le traitement de sous-ensembles deviennent uniformes et cohérentes.
+L'objet composite est un **design pattern structurel** qui permet de manipuler un ensemble d’objets comme s’il s’agissait d’un seul objet. Ce modèle est particulièrement utile pour représenter des **structures hiérarchiques**, telles que des arbres ou des graphes. En l'utilisant, les opérations comme l’ajout, la suppression ou le traitement de sous-ensembles deviennent plus uniformes et cohérentes.
 
 ### **Forces :**
 - Simplifie la gestion des **structures complexes**.
@@ -121,5 +121,9 @@ L’utilisation du patron composite est une bonne approche à ce problème, car 
 ---
 
 ### **Infos supplémentaires :**
-- **Limitations :** le modèle peut devenir complexe si les composants diffèrent beaucoup ou si la structure est profonde.
+- **Limitations :** le modèle peut devenir complexe si les composants diffèrent beaucoup ou si la structure est profonde. Il serait donc nécessaire de trop généraliser le comportement "par défaut" (l'interface) et la rendrait plus difficile à comprendre.
 - **Recommandation :** adopter le modèle composite lorsque les éléments partagent un comportement cohérent et une logique hiérarchique.
+
+### **Sources :**
+[Wikipedia - Composite (patron de conception)](https://fr.wikipedia.org/wiki/Composite_(patron_de_conception))
+[Refactoring Guru - Composite](https://refactoring.guru/design-patterns/composite)
