@@ -86,9 +86,9 @@ public class Main {
 
 ### **Exemple : Gestion d'une application de gestion des tâches**
 
-**Modèle** : gère une liste de tâches, avec leurs états (à faire, en cours, terminée).
-**Vue** : affiche les tâches dans une interface web ou mobile.
-**Contrôleur** : traite les actions utilisateur (ajouter, modifier, supprimer une tâche) et met à jour le modèle et la vue.
+- **Modèle** : gère une liste de tâches, avec leurs états (à faire, en cours, terminée).
+- **Vue** : affiche les tâches dans une interface web ou mobile.
+- **Contrôleur** : traite les actions utilisateur (ajouter, modifier, supprimer une tâche) et met à jour le modèle et la vue.
 
 ---
 
