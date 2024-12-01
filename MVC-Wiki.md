@@ -94,7 +94,7 @@ public class Main {
 
 ## 4 - Contexte d’application
 
-### ** Cas pratiques :**
+### **Cas pratiques :**
 
 - **Applications web** : avec ou sans frameworks comme Spring MVC ou Laravel.
 - **Applications desktop** : développement avec des interfaces utilisateur graphiques.
