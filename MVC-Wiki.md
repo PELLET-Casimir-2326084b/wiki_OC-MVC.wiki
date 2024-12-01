@@ -113,6 +113,8 @@ public class Main {
 
 ## 6 - Solutions
 
+### Comparaison avec d'autres approches :
+
 Le modèle MVC offre une approche modulaire et robuste pour séparer les responsabilités dans une application. Cette séparation rend le développement, la maintenance et la collaboration plus efficaces.
 
 | Critère                | Modèle MVC            | Architecture Monolithique   |
