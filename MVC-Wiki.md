@@ -115,13 +115,13 @@ public class Main {
 
 Le modèle MVC offre une approche modulaire et robuste pour séparer les responsabilités dans une application. Cette séparation rend le développement, la maintenance et la collaboration plus efficaces.
 
-| Critère                | Modèle MVC            | Architecture Monolithique   | MVVM / MVP                     |
-|------------------------|-----------------------|-----------------------------|---------------------------------|
-| **Séparation du code**  | Très bonne           | Faible                      | Bonne                          |
-| **Réutilisabilité**     | Élevée               | Moyenne                     | Élevée                         |
-| **Facilité de test**    | Bonne (surtout le modèle) | Faible                      | Bonne                          |
-| **Complexité initiale** | Moyenne              | Faible                      | Moyenne                        |
-| **Adaptabilité**        | Élevée               | Faible                      | Élevée                         |
+| Critère                | Modèle MVC            | Architecture Monolithique   |
+|------------------------|-----------------------|-----------------------------|
+| **Séparation du code**  | Très bonne           | Faible                      |
+| **Réutilisabilité**     | Élevée               | Moyenne                     |
+| **Facilité de test**    | Bonne (surtout le modèle) | Faible                 |
+| **Complexité initiale** | Moyenne              | Faible                      |
+| **Adaptabilité**        | Élevée               | Faible                      |
 
 
 ### **Meilleures pratiques** :
