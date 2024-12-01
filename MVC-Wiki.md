@@ -94,7 +94,7 @@ public class Main {
 
 ## 4 - Contexte d’application
 
-**### Cas pratiques :**
+### ** Cas pratiques :**
 
 - **Applications web** : avec ou sans frameworks comme Spring MVC ou Laravel.
 - **Applications desktop** : développement avec des interfaces utilisateur graphiques.
@@ -124,7 +124,7 @@ Le modèle MVC offre une approche modulaire et robuste pour séparer les respons
 | **Adaptabilité**        | Élevée               | Faible                      | Élevée                         |
 
 
-**Meilleures pratiques** :
+### **Meilleures pratiques** :
 - Garder le modèle indépendant des autres composants.
 - Minimiser les responsabilités du contrôleur (évitons les "contrôleurs obèses").
 - Ne pas inclure de logique métier dans la vue.
