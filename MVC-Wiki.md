@@ -133,5 +133,5 @@ Le modèle MVC offre une approche modulaire et robuste pour séparer les respons
 ---
 
 ## Infos supplémentaires :
-**Limitations** : MVC peut devenir complexe pour des projets très simples ou des équipes inexpérimentées.
-**Recommandation** : idéal pour des projets évolutifs et collaboratifs, où la modularité et la maintenance sont essentielles.
+- **Limitations** : MVC peut devenir complexe pour des projets très simples ou des équipes inexpérimentées.
+- **Recommandation** : idéal pour des projets évolutifs et collaboratifs, où la modularité et la maintenance sont essentielles.
