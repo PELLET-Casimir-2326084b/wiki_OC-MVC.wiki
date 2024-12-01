@@ -1,85 +1,137 @@
-### Objet composite : Recherches
+ # Modèle MVC
 
-## 1-Comprendre l'objet composite 
+---
 
-L’objet composite est un modèle de conception (design pattern), appartenant à la catégorie structurelle, qui permet de traiter un groupe d’objets de la même manière qu’un objet individuel. Il est souvent utilisé pour représenter des structures hiérarchiques comme des arbres
-Il facilite également les opérations comme l’ajout, la suppression ou le traitement d’un ensemble d’éléments de manière uniforme
+## 1 - Comprendre le modèle MVC
 
-# Force : 
-Simplifie gestion des structures complexes
-Permet d’ajouter ou de retirer des composants dynamiquement
-Facilite la réutilisation et l’extension du code
-
-# Faiblesse : 
-Peut devenir coûteux si structure très profonde
-Complexifie gestion des comportements spécifiques si les objets diffèrent beaucoup
-
-# Principe : 
-Chaque objet dans la hiérarchie partage une interface commune
-Il y a 2 types d’objets : 
-Composants simples (leaf) : objet sans sous-éléments
-Composants composites (composite) : conteneurs qui regroupent d’autres composants (simples ou composites)
-
-## 2-Peudo-code
+Le modèle **MVC (Model-View-Controller)** est un **design pattern architectural** qui sépare une application en trois composantes principales : le **Modèle**, la **Vue**, et le **Contrôleur**. Cette séparation permet de structurer le code, de rendre les applications plus modulaires, et de faciliter leur maintenance.
 
 
-## 3-Contexte concret
-Un cas réel : une arborescence de fichiers et de dossiers
-Dossier Racine
-Dossier “Documents”
-Fichier “CV.pdf”
-Fichier “Rapport.docx”
-Dossier “Images”
-Fichier “photo.jpg”
+### **Forces :**
+- Séparation des préoccupations : chaque composante a un rôle clair et distinct.
+- Extensibilité : facilité d’ajouter ou de modifier des fonctionnalités.
+- Réutilisabilité : composants indépendants réutilisables dans différents contextes.
+- Collaboration simplifiée : développeurs back-end et front-end peuvent travailler séparément.
+
+### **Faiblesses :**
+- Complexité initiale : nécessite une bonne compréhension du modèle.
+- Risque de liens trop étroits entre les composants si mal implémenté.
+- Surcharge cognitive pour des projets très simples, à utiliser dans des moyens ou grands projets.
+
+### **Principe :**
+- Modèle : gère les données, la logique métier et l’accès à la base de données.
+- Vue : affiche les données (interface utilisateur) et reste indépendante de la logique métier.
+- Contrôleur : agit comme un intermédiaire entre le modèle et la vue, gère les entrées utilisateur et met à jour les autres composants.
+
+---
+
+## 2 - Pseudo-code
+
+// Modèle : Gestion des données
+class Modele {
+    private String donnees;
+
+    public String getDonnees() {
+        return donnees;
+    }
+
+    public void setDonnees(String donnees) {
+        this.donnees = donnees;
+    }
+}
+
+// Vue : Affichage des données
+class Vue {
+    public void afficher(String donnees) {
+        System.out.println("Données affichées : " + donnees);
+    }
+}
+
+```java
+// Contrôleur : Interaction utilisateur
+class Controleur {
+    private Modele modele;
+    private Vue vue;
+
+    public Controleur(Modele modele, Vue vue) {
+        this.modele = modele;
+        this.vue = vue;
+    }
+
+    public void mettreAJourModele(String nouvellesDonnees) {
+        modele.setDonnees(nouvellesDonnees);
+    }
+
+    public void rafraichirVue() {
+        vue.afficher(modele.getDonnees());
+    }
+}
+
+// Exemple d'utilisation
+public class Main {
+    public static void main(String[] args) {
+        Modele modele = new Modele();
+        Vue vue = new Vue();
+        Controleur controleur = new Controleur(modele, vue);
+
+        controleur.mettreAJourModele("Hello MVC");
+        controleur.rafraichirVue();
+    }
+}
+```
+
+---
+
+## 3 - Contexte concret
+
+### **Exemple : Gestion d'une application de gestion des tâches**
+
+**Modèle** : gère une liste de tâches, avec leurs états (à faire, en cours, terminée).
+**Vue** : affiche les tâches dans une interface web ou mobile.
+**Contrôleur** : traite les actions utilisateur (ajouter, modifier, supprimer une tâche) et met à jour le modèle et la vue.
+
+---
+
+## 4 - Contexte d’application
+
+**### Cas pratiques :**
+
+- **Applications web** : avec ou sans frameworks comme Spring MVC ou Laravel.
+- **Applications desktop** : développement avec des interfaces utilisateur graphiques.
+- **Applications mobiles** : architecture pour iOS (MVC classique) ou Android (MVVM dérivé).
+- **Jeux vidéo** : gestion de la logique de jeu séparée de l’interface utilisateur.
+
+---
+
+## 5 - Problématique
+
+- Comment organiser efficacement le code pour séparer les préoccupations métier, interface, et interactions utilisateur ?
+- Comment améliorer la réutilisabilité et la modularité dans des applications complexes ?
+- Quels avantages offre le modèle MVC par rapport aux architectures monolithiques ?
+
+---
+
+## 6 - Solutions
+
+Le modèle MVC offre une approche modulaire et robuste pour séparer les responsabilités dans une application. Cette séparation rend le développement, la maintenance et la collaboration plus efficaces.
+
+| Critère                | Modèle MVC            | Architecture Monolithique   | MVVM / MVP                     |
+|------------------------|-----------------------|-----------------------------|---------------------------------|
+| **Séparation du code**  | Très bonne           | Faible                      | Bonne                          |
+| **Réutilisabilité**     | Élevée               | Moyenne                     | Élevée                         |
+| **Facilité de test**    | Bonne (surtout le modèle) | Faible                      | Bonne                          |
+| **Complexité initiale** | Moyenne              | Faible                      | Moyenne                        |
+| **Adaptabilité**        | Élevée               | Faible                      | Élevée                         |
 
 
-## 4-Contexte d’application 
-Autres cas : 
-Gestion de menu dynamiques dans une app web
-Modélisation de structure d’organisation
-Organigramme : structure hiérarchique d’une entreprise
-Jeux vidéo : gestion d’objets graphiques
+**Meilleures pratiques** :
+- Garder le modèle indépendant des autres composants.
+- Minimiser les responsabilités du contrôleur (évitons les "contrôleurs obèses").
+- Ne pas inclure de logique métier dans la vue.
+- Utiliser des frameworks adaptés pour une implémentation efficace (ex. Spring, Angular).
 
+---
 
-## 5-Problematique
-Comment structurer et gérer efficacement des données hiérarchiques dans un projet ?
-Quels avantages offre l’objet composite par rapport à d’autres approches?
-Comment simplifier le code tout en conservant la modularité ?
-Comment représenter efficacement une structure hiérarchique  d’objets tout en permettant leur manipulation uniforme
-
-## 6-Solutions 
-Illustrer solution possible en pseudo-code
-Préparer une comparaison entre objet composite et autre approches (structures imbriqué simples)
-Identifier meilleures pratiques pour implémenter ce modèle
-
-Recherches Flavio : 
-
-Contexte : 
-
-Les objets composites font référence au patron composite (design pattern Composite) qui permet d’avoir une structure récursive arborescente. (exemple : dossier, sous-dossiers et fichiers). Elle permet d’organiser et regrouper des objets de différentes classes gardant la même fonctionnalité abstraite, et de les manipuler plus simplement.
-
-On peut prendre pour exemple une interface graphique. Cette interface a des conteneurs, des zones de textes, des boutons, et des conteneurs peuvent contenir tous ces objets à la fois. Il faut imaginer un arbre, avec les feuilles étant des objets qui n’ont pas de sous-éléments. Un patron composite permettrait de garder une structure uniforme dans le code, de les manipuler uniformément (chaque objet peut avoir une méthode rendu(), et il suffirait juste d’appeler cette méthode pour tous).
-
-Problématique : 
-
-Comment concevoir un système permettant de traiter de manière homogène des objets, tout en facilitant leur manipulation et leur extensibilité ? 
-Sans modèle structuré, le code finit chaotique, difficile à maintenir et peu modulable. De plus, il devient compliqué d’ajouter des objets sans rendre le code encore plus dense.
-
-Solution : 
-
-L’utilisation du patron composite est une bonne approche à ce problème, car elle permet de regrouper tous les objets sous un même schéma d’implémentation, avec un comportement par défaut défini par le composant, ainsi que de conserver une hiérarchisation des éléments.
-
-Mettre en oeuvre : 
-
-
-
-Infos supplémentaires : 
-
-Limitations : si les objets composite sont très complexes, le code peut être dense et difficile à comprendre, nécessite que les objets ont un comportement plus ou moins similaire
-
-Wiki : sur github, 1 seul repo pour les deux modèles de conception
-
-
-
-
-
+## Infos supplémentaires :
+**Limitations** : MVC peut devenir complexe pour des projets très simples ou des équipes inexpérimentées.
+**Recommandation** : idéal pour des projets évolutifs et collaboratifs, où la modularité et la maintenance sont essentielles.
